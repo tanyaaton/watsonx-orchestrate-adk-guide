@@ -1,0 +1,185 @@
+--- Page 1 ---
+# METRO SYSTEMS CORPORATION PUBLIC CO., LTD.
+
+## Overview
+- This is a multi-site certificate, additional site(s) are listed on the next page(s)
+- Bureau Veritas Certification Holding SAS - UK Branch certifies that the Management System of the above organisation has been audited and found to be in accordance with the requirements of the management system standards detailed below
+
+## ISO/IEC 20000-1:2018
+### Scope of certification
+The IT SERVICE MANAGEMENT SYSTEM FOR THE PROVISION OF OUTSOURCING SERVICES FOR HELPDESK OPERATION (SERVICE DESK), HARDWARE AND SOFTWARE SUPPORT AND SYSTEM ADMINISTRATION SUPPORT, MANAGED CLOUD SERVICES
+
+## Details
+| Original cycle start date | Expiry date of previous cycle | Certification / Recertification Audit date | Certification / Recertification cycle start date |
+| --- | --- | --- | --- |
+| 16 September 2022 | NA | 11 May 2022 | 16 September 2022 |
+
+Subject to the continued satisfactory operation of the organisation’s Management System, this certificate expires on: 23 May 2025
+
+Certificate No.: TH019684 Version: 2 Issue date: 07 May 2025
+
+## Significance
+Signed on behalf of BVCH SAS UK Branch
+Certification Body Address: 5th Floor, 100 Lower Thames Street, London, EC3R 6DL, United Kingdom
+Local Office: Bureau Veritas Certification (Thailand) Ltd. 16th Floor, Bangkok Tower, 2170 New Petchaburi Road, Bangkae, Huaykwang, Bangkok 10310, Thailand
+
+Further clarifications regarding the scope and validity of this certificate, and the applicability of the management system requirements, please call: +66 2 670 4800
+
+CER CERTIF ALL TPL 002 Rev 4.3
+
+## Logos
+![Member of Multilateral Recognition Arrangement Logo](#image_not_provided)
+![UKAS Management Systems Logo](#image_not_provided)
+
+
+--- Page 2 ---
+# METRO SYSTEMS CORPORATION PUBLIC CO., LTD.
+
+## ISO/IEC 20000-1:2018
+### Scope of certification
+
+| Site Name              | Site Address                                                                 | Site Scope                                                        |
+|-----------------------|-----------------------------------------------------------------------------|-------------------------------------------------------------------|
+| HEAD OFFICE           | 400 CHALERMPRAKIAT RAMA IX ROAD, Nong Bon, Prawet, Bangkok 10250 THAILAND      | MANAGED CLOUD SERVICES, CENTRALIZED MANAGEMENT                    |
+| DR SITE BANGRAK        | NATIONAL TELECOMMUNICATIONS BUILDING, Bang Rak National Park Building, 8th Floor, Charoen Krung Road, Bang Rak Subdistrict, Bang Rak District, Bangkok 10501 THAILAND | DR FACILITIES FOR CLOUD SERVICES                                |
+| DR SITE NONTHANBURI   | Nonthaburi Telecommunication Center, 299 Tiwanon Road, Tambon Bangkrasor, Amphoe Mueang, Nonthaburi 11000 THAILAND | -                                                                     |
+| SM TOWER             | SM Tower 16th Floor, 979/30 Phaholyothin Road, Phayatai, Phayatai, Bangkok 10400 THAILAND | OUTSOURCING SERVICES FOR HELPDESK OPERATION (SERVICE DESK), HARDWARE AND SOFTWARE SUPPORT AND SYSTEM ADMINISTRATION SUPPORT |
+
+## Certifications
+- Certificate No.: TH019684
+- Version: 2
+- Issue date: 07 May 2025
+
+Signed on behalf of BVCH SAS UK Branch
+Certification Body Address: 5th Floor, 100 Lower Thames Street, London, EC3R 6DL, United Kingdom
+Local Office: Bureau Veritas Certification (Thailand) Ltd. 16th Floor, Bangkok Tower, 2170 New Petchburi Road, Bangkae, Huaykwang, Bangkok 10310, Thailand
+
+Further clarifications regarding the scope and validity of this certificate, and the applicability of the management system requirements, please call: 66 2 670 4800
+
+CER CERTIF ALL TPL 001 Rev 4.3
+--- Page 1 ---
+# METRO SYSTEMS CORPORATION PCL
+
+## Overview
+- This is a multi-site certificate, additional site(s) are listed on the next page(s)
+- Bureau Veritas Certification Holding SAS - UK Branch certifies that the Management System of the above organisation has been audited and found to be in accordance with the requirements of the management system standards detailed below.
+
+## ISO/IEC 27001:2013
+### Scope of certification
+- INFORMATION MANAGEMENT SYSTEMS APPLY TO THE PROVISION OF THE SURVEILLANCE CENTER FOR SECURITY INFORMATION AND EVENT MANAGEMENT SERVICE, PREMIUM SUPPORT, MANAGED SERVICE, BUSINESS CONTINUITY SERVICE, CLOUD & SOLUTION, INFORMATION TECHNOLOGY SUPPORT, BUSINESS APPLICATION MANAGEMENT, HUMAN RESOURCE, BUSINESS PROCESS AND RISK MANAGEMENT
+- SOA: STATEMENT OF APPLICABILITY REV 04, RELEASED ON 24/08/2023
+
+## Certificate Details
+| Original cycle start date | Expiry date of previous cycle | Certification / Recertification Audit date | Certification / Recertification cycle start date |
+| --- | --- | --- | --- |
+| 18 November 2019 | 17 November 2022 | 13 September 2022 | 03 March 2023 |
+
+Subject to the continued satisfactory operation of the organisation's Management System, this certificate expires on: 31 October 2025
+
+Certificate No.: TH020571 Version: 3 Issue date: 19 December 2023
+
+## Logos and Certifications
+- Signed on behalf of BVCH SAS UK Branch
+- Certification Body Address: 5th Floor, 66 Prescott Street, London, E18HG, United Kingdom
+- Local Office: Bureau Veritas Certification (Thailand) Ltd. 16th Floor, Bangkok Tower, 2170 New Petchaburi Road, Bangkae, Huaykwang, Bangkok 10310, Thailand
+- Further clarifications regarding the scope and validity of this certificate, and the applicability of the management system requirements, please call: +66 2 670 4800
+- UKAS Certificate Template Multi Site Rev.4.1
+
+## QR Code
+![](QR_code_image)
+
+
+--- Page 2 ---
+# METRO SYSTEMS CORPORATION PCL
+## ISO/IEC 27001:2013
+### Scope of certification
+| Site Name | Site Address | Site Scope |
+| --- | --- | --- |
+| HEAD OFFICE | 400 CHALERMPRAKIAT RAMA IX ROAD, Nong Bon, Prawet, BANGKOK 10250 THAILAND | INFORMATION MANAGEMENT SYSTEMS APPLY TO THE PROVISION OF THE SURVEILLANCE CENTER FOR SECURITY INFORMATION AND EVENT MANAGEMENT SERVICE; PREMIUM SUPPORT; MANAGED SERVICE; BUSINESS CONTINUITY SERVICE; CLOUD & SOLUTION; INFORMATION TECHNOLOGY SUPPORT; BUSINESS APPLICATION MANAGEMENT; HUMAN RESOURCE; BUSINESS PROCESS AND RISK MANAGEMENT |
+| SITE 1 | DR SITE: NONTHABBURI TELECOMMUNICATION CENTER, 299 TIWANON RD., TAMBON BANGKRA SOR, AMPHOE MUEANG, NONTHABURI 11000 THAILAND | DR SITE FOR IT INFRASTRUCTURE AND CLOUD SERVICE SECOND AREA WHEN A PRIMARY LOCATION BECOMES UNUSABLE DUE TO FAILURE OR DISASTER |
+| SITE 2 | ALTERNATE SITE & SOC: 16TH FLOOR SM TOWER, 979/27-31 PHAHOLYOUTHIN ROAD, SAMSEAN-NAI, PHAYATHAI, BANGKOK 10400 THAILAND | ALTERNATE SITE WHEN A PRIMARY LOCATION BECOMES UNUSABLE DUE TO FAILURE OR DISASTER |
+| SITE 3 | NATIONAL TELECOMMUNICATIONS BUILDING : BANG RAK NATIONAL PARK BUILDING, 8TH FLOOR, CHAROEN KRUNG ROAD, BANG RAK SUBDISTRICT, BANG RAK DISTRICT, BANGKOK 10501 THAILAND | MAIN SITE OF CLOUD SERVICE |
+
+Certificate No.: TH020571 Version: 3 Issue date: 19 December 2023
+
+Signed on behalf of BVCH SAS UK Branch
+Certification Body Address: 5th Floor, 66 Prescott Street, London, E18HG, United Kingdom
+Local Office: Bureau Veritas Certification (Thailand) Ltd. 16th Floor, Bangkok Tower, 2170 New Petchaburi Road, Bangkapi, Huaykwang, Bangkok 10310, Thailand
+
+Further clarifications regarding the scope and validity of this certificate, and the applicability of the management system requirements, please call: +66 2 670 4800
+
+UKAS Certificate Template Multi Site Rev.4.1
+--- Page 1 ---
+# METRO SYSTEMS CORPORATION PUBLIC COMPANY LIMITED
+
+## Overview
+The above organisation has been audited and found to be in accordance with the requirements of the management system standards detailed below.
+
+## ISO 9001:2015 Certification
+### Scope of certification
+- SUPPLIY OF MEDIUM SCALE COMPUTERS, PERSONAL COMPUTERS, PRINTERS, DATA STORAGE DEVICES, IT SUPPLIER, NETWORKING PRODUCTS, SOFTWARE SOLUTIONS, IP TECHNOLOGIES, CLOUD SERVICE, APPLICATION SERVICE, IT CRISIS BACK-UP SYSTEMS, IT SERVICES AND IT SYSTEM MANAGEMENT SERVICES
+- SUPPLIY OF SOLUTIONS SOFTWARE PRODUCTS AND SERVICE INCLUDING A TRAINING CENTER SOFTWARE SOLUTIONS TO CUSTOMERS
+- DISTRIBUTION THE COMPUTER PRODUCTS, CONNECTIONS AND SOFTWARE PRODUCTS THROUGH IT SERVICE PROVIDERS
+
+## Details
+| Original cycle start date | 15 March 2010 |
+|-----------------------|---------------|
+| Expiry Date of Previous Cycle | NA             |
+| Certification / Recertification Audit date | NA               |
+| Certification / Recertification cycle start date | 13 March 2023     |
+| Subject to the continued satisfactory operation of the organisation's Management System, this certificate expires on | 13 March 2026   |
+
+## Certificate Information
+- **Certificate No.:** TH020791
+- **Version:** 1
+- **Issue Date:** 13 March 2023
+
+## Signatures
+- Signed on behalf of BVCH SAS UK Branch
+
+## Logos
+- Member of Multilateral IAF Recognition Arrangement
+- UKAS Management Systems
+
+
+--- Page 2 ---
+# METRO SYSTEMS CORPORATION PUBLIC COMPANY LIMITED
+## ISO 9001:2015
+### Scope of certification
+<table>
+<thead>
+<tr>
+<th>Site Name/Location</th>
+<th>Site Address</th>
+<th>Site Scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SITE 1</td>
+<td>METRO SYSTEMS CORPORATION PUBLIC COMPANY LIMITED (HEAD OFFICE) : 400 CHALERMPRAKIAT RAMA IX ROAD, NONGBON, PRAWET, BANGKOK 10250 THAILAND</td>
+<td>SERVICE OF MEDIUM SCALE COMPUTERS, PERSONAL COMPUTERS, PRINTERS, DATA STORAGE DEVICES, IT SUPPLIER, NETWORKING PRODUCTS, SOFTWARE SOLUTIONS, IP TECHNOLOGIES, CLOUD SERVICE, APPLICATION SERVICE, IT CRISIS BACK-UP SYSTEMS, IT SERVICES AND IT SYSTEM MANAGEMENT SERVICES</td>
+</tr>
+<tr>
+<td>SITE 2</td>
+<td>METRO SYSTEMS CORPORATION PUBLIC COMPANY LIMITED (TRAINING CENTER) : 979/27-31 16TH FLOOR, SM TOWER, PHAHOLYOTHIN ROAD, SAMSENNAI, PAYATHAI, BANGKOK 10400 THAILAND</td>
+<td>SERVICE OF SOLUTIONS SOFTWARE PRODUCTS AND SERVICE INCLUDING A TRAINING CENTER SOFTWARE SOLUTIONS TO CUSTOMERS</td>
+</tr>
+<tr>
+<td>SITE 3</td>
+<td>METRO CONNECT COMPANY LIMITED : 400 CHALERMPRAKIAT RAMA IX ROAD, Nongbon, Prawet, Bangkok 10250 THAILAND</td>
+<td>DISTRIBUTION THE COMPUTER PRODUCTS, CONNECTIONS AND SOFTWARE PRODUCTS THROUGH IT SERVICE PROVIDERS</td>
+</tr>
+</tbody>
+</table>
+Certificate no.: TH020791 Version: 1 Issue Date: 13 March 2023
+
+Signed on behalf of BVCH SAS UK Branch
+
+Certification Body Address: 5th Floor , 66 Prescott Street, London, E18HG, United Kingdom
+
+Local office: Bureau Veritas Certification (Thailand) Ltd. 16th Floor, Bangkok Tower,
+2170 New Petchaburi Road, Bangkapi, Huaykwang, Bangkok 10310, Thailand
+
+Further clarifications regarding the scope and validity of this certificate, and the applicability
+of the management system requirements, please call: +66 2 670 4800

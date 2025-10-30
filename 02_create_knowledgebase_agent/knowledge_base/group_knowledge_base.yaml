@@ -1,0 +1,54 @@
+spec_version: v1
+kind: knowledge_base
+name: group_knowledge_base
+description: |
+  This is a part of Metro Systems Corporation Public Company Limited (MSC) knowledge base, covering award topics.
+  1. Award_rating: recognition in sustainability and governance ratings.
+  - ESG & Sustainability Recognition – MSC has been awarded the SET ESG Ratings 2024 (rating A) by the Stock Exchange of Thailand for continuous and outstanding corporate sustainability achievements benefiting the environment and society.
+  - Corporate Governance Recognition (CGR) – MSC achieved "Excellent" (5-star) in the 2023 Corporate Governance Report of Thai Listed Companies (CGR), organized by the Stock Exchange of Thailand and IOD (Thai Institute of Directors).
+  
+  2. Internal_policy: 
+  - Code of Conduct: includes corporate values, HR policies, governance standards, conflict of interest and related-party transactions policies, insider information safeguards
+  - Social Media Policy (นโยบายการใช้สื่อสังคมออนไลน์): provides guidelines for employee use of social media.
+  - Related-Party Transactions Policy (นโยบายการทำรายการเกี่ยวโยง): comprehensive policy document MSC-P08/2568 for managing transactions between MSC and related parties to ensure transparency and fair treatment of shareholders
+  - Tax Policy (นโยบายด้านภาษีอากร): defines the company's approach to tax management and compliance.
+
+  3. Risk_compliance 
+  - Risk Management Policy (นโยบายการบริหารความเสี่ยง): establishes the company-wide framework for managing risk.
+  - Anti-Corruption Policy (นโยบายต่อต้านการทุจริตคอร์รัปชัน): details the company's commitment to combatting corruption in all forms.
+  - Conflict of Interest & Insider Information Policy (นโยบายการป้องกันความขัดแย้งทางผลประโยชน์): comprehensive framework to prevent conflicts of interest and insider trading
+  - Information Disclosure and Transparency Policy (นโยบายการเปิดเผยข้อมูลและความโปร่งใส): governs the dissemination of company information to stakeholders.
+
+  4. Social_human_rights_policy
+  - Human Rights Policy (นโยบายสิทธิมนุษยชน): affirms the company's commitment to respecting human rights across its operations.
+  - Corporate Social Responsibility (CSR) Policy (นโยบายความรับผิดชอบต่อสังคม): outlines the company's commitment to sustainable business practices and social development.
+  - Intellectual Property Protection Policy (นโยบายเกี่ยวกับการคุ้มครองทรัพย์สินทางปัญญา): framework for safeguarding company and third-party intellectual assets.
+
+  5. Standard_measuring_system
+  - ISO/IEC 27001:2013 - Information Security Management (ระบบบริหารความมั่นคงปลอดภัยเทคโนโลยีสารสนเทศ): certification for the company's Information Security Management System (ISMS).
+  - ISO/IEC 20000-1:2018 - IT Service Management (ระบบบริหารการบริหารงานบริการด้านเทคโนโลยีสารสนเทศ): certification for the company's IT Service Management System (ITSMS).
+  - ISO 9001:2015 - Quality Management (ระบบบริหารคุณภาพ): certification for the company's quality management system. 
+
+
+documents:
+  - path: ./award_rating.pdf
+  - path: ./human_right_policy.txt
+  - path: ./internal_policy.txt
+  - path: ./measuring_system.txt
+  - path: ./risk_compliance.txt
+
+vector_index:
+  embeddings_model_name: intfloat/multilingual-e5-large
+
+conversational_search_tool:
+  language: "th"
+  generation:
+    enabled: False
+  confidence_thresholds:
+    retrieval_confidence_threshold: 'Low'
+    response_confidence_threshold: 'Low'
+  query_rewrite:
+    enabled: True
+  citations:
+    citations_shown: -1
+  
